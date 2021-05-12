@@ -1,4 +1,3 @@
-# 参考サイト
 ### Cloudflare Workers + GitHub Issues + GitHub Actionsでブログを作る
 https://english-notes.jser.workers.dev/entry/3
 ### GitHub Issuesでブログを作る
